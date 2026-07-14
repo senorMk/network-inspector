@@ -1,0 +1,12 @@
+node_modules/
+out/
+release/
+dist/
+*.log
+*.tsbuildinfo
+.DS_Store
+.env
+.env.*
+
+# Planning doc lives in Google Drive, not the repo
+PLAN.md
